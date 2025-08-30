@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promise Page</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #000, #111);
+      color: #eee;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    h2 {
+      font-size: 22px;
+      margin-top: 10px;
+      color: #aaa;
+      cursor: pointer;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 40px 0;
+    }
+    button {
+      background: #333;
+      color: white;
+      border: 2px solid #666;
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #444;
+      border-color: #888;
+    }
+  </style>
+</head>
+<body onclick="playSong()">
+  
+  <h2>Tap anywhere to play the song 🎵</h2>
+
+  <p>
+   (hedu hedu vachna)<br>
+  I messed up by going silent. It wasnt my intention to hurt you.I understand what you must be feeling. Life is like this, no one is ever really experienced when it comes to these 
+   things. Some lessons are hard learned, and maybe this one is mine. Its my mistake, I agree. And Im sorry for it. 
+   Im not saying this to look good or prove myself innocent in front of you...I just dont want to lose you as a friend. 
+   But its okay, I get it. Take your time. Lets not drag blame games, they never reach the right conclusion. You are right at your place, 
+   and all I can do is apologize. It might sound casual, but trust me, its hurting me too. Still thik ahe, I wont force my POV anymore. 
+   Jitna gussa nikalna hai, nikal le mujhpe. Mai ready hu rukne ke liye. Tera move on hone tak nahi karungi text, If you 
+   want…and mat karna trust jab tak punha tera trust jeet na lu par aise chodke nhi jaa n please
+  </p>
+<nav>
+   <a href="./game.html">
+  <button onclick="goNext()">Chal tera gussa nikalte hai →</button></a>
+
+  <!-- Hidden audio player -->
+  <audio id="song" autoplay loop>
+      <source src="song\Lyrical Nazrein Milaana Nazrein Churaana  Jaane Tu Ya Jaane Na  Imran Khan  Genelia D'Souza - T-Series.mp3" type="audio/mpeg"></audio>
+  <script>
+    function playSong() {
+      let song = document.getElementById("song");
+      song.play();
+    }
+    function goNext() {
+      window.location.href = "nextpage.html"; // link to the next page
+    }
+  </script>
+</body>
+</html>
+
